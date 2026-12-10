@@ -1,10 +1,9 @@
 {
-  "updatedAt": "2026-12-09T03:47:42.773Z",
+  "updatedAt": "2026-12-10T07:40:25.277Z",
   "roles": [
     "壁の教祖",
     "夜活の民🌙",
     "朝活の民☀️",
-    "パチスロ民",
     "ツイステ民",
     "星の翼民",
     "グラクロ民",
@@ -286,8 +285,8 @@
     },
     {
       "id": "1305076349827940403",
-      "name": "マヱリベリヰ",
-      "avatar": "https://cdn.discordapp.com/avatars/1305076349827940403/279b3039579630fdf78192c2dbd23fca.png?size=128",
+      "name": "歩足り",
+      "avatar": "https://cdn.discordapp.com/avatars/1305076349827940403/e2c8ef9299b3f473ef1ba630bf133ee9.png?size=128",
       "roles": [],
       "comment": "鋭いツッコミとキレのあるプレイングで勝ち筋が決まる！🗡️",
       "joinedAt": "2025-08-30T02:58:46.980000+00:00"
@@ -295,7 +294,7 @@
     {
       "id": "1091042098251321435",
       "name": "壁の教祖",
-      "avatar": "https://cdn.discordapp.com/avatars/1091042098251321435/956a39ea8a3a8e229a1a9387b5e07391.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1091042098251321435/049472c16dd128f6a6afaa1085ab876c.png?size=128",
       "roles": [
         "DDFFの民",
         "雀魂民",
@@ -496,7 +495,7 @@
     {
       "id": "997833252968595516",
       "name": "らり",
-      "avatar": "https://cdn.discordapp.com/avatars/997833252968595516/f8c480ceab75ac5fcd6025a3f524ee11.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/997833252968595516/24983b1f97acfe5170d77bd8a03d2506.png?size=128",
       "roles": [
         "Skyの民",
         "第五人格民",
@@ -877,7 +876,7 @@
     {
       "id": "1441948158816162005",
       "name": "來狂/空食べたい",
-      "avatar": "https://cdn.discordapp.com/avatars/1441948158816162005/ce341967d3d5d57dda8c9609069664bc.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1441948158816162005/3a660387ae54acd9978a25a74d1ff22c.png?size=128",
       "roles": [
         "深夜帯メンション可⭕️",
         "ポケモン民",
@@ -1144,26 +1143,6 @@
       "joinedAt": "2026-11-04T12:33:23.710000+00:00"
     },
     {
-      "id": "733685637512691742",
-      "name": "しえる",
-      "avatar": "https://cdn.discordapp.com/avatars/733685637512691742/9b571f5459c352658f29594158c7ed84.png?size=128",
-      "roles": [
-        "深夜帯メンション可⭕️",
-        "アークナイツ民",
-        "ペルソナ民",
-        "TRPG民",
-        "フォトナ民",
-        "APEX民",
-        "トリッカル民",
-        "パチスロ民",
-        "夜活の民🌙",
-        "ゴッフィ民",
-        "マイクラ民"
-      ],
-      "comment": "アークナイツ、ペルソナ、TRPG、APEXなどのロールがあります。ゲームや卓の話題をぜひどうぞ！",
-      "joinedAt": "2026-11-05T13:45:22.606000+00:00"
-    },
-    {
       "id": "1274730121592438819",
       "name": "れーぷ",
       "avatar": "https://cdn.discordapp.com/avatars/1274730121592438819/5703782e9156239a1eff1ab741b21e73.png?size=128",
@@ -1201,7 +1180,7 @@
     {
       "id": "1094581781702922280",
       "name": "はマち",
-      "avatar": "https://cdn.discordapp.com/avatars/1094581781702922280/7f144db64b27f97f6a98dea26226a386.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1094581781702922280/6b35d19268bff1c6af3ba74e3aa83ef7.png?size=128",
       "roles": [
         "夜活の民🌙",
         "深夜帯メンション不可❌"
@@ -1255,6 +1234,18 @@
       ],
       "comment": "自己紹介は準備中です。",
       "joinedAt": "2026-12-05T03:33:31.218000+00:00"
+    },
+    {
+      "id": "692040218177437807",
+      "name": "あむたろー",
+      "avatar": "https://cdn.discordapp.com/avatars/692040218177437807/6d156886e0dc06670565c0232096b0d4.png?size=128",
+      "roles": [
+        "深夜帯メンション可⭕️",
+        "ギルギア民",
+        "夜活の民🌙"
+      ],
+      "comment": "自己紹介は準備中です。",
+      "joinedAt": "2026-12-09T13:21:16.402000+00:00"
     }
   ]
 }
