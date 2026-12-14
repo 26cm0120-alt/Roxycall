@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:35:37.220Z",
+  "updatedAt": "2026-12-14T07:59:05.189Z",
   "roles": [
     "壁の教祖",
     "夜活の民🌙",
@@ -90,7 +90,7 @@
   "members": [
     {
       "id": "1358889280767791216",
-      "name": "アラサーたっけん20歳",
+      "name": "たっけん",
       "avatar": "https://cdn.discordapp.com/avatars/1358889280767791216/efd96fb83959f9fdeb0db3e4e7952ba1.png?size=128",
       "roles": [
         "雀魂民",
@@ -418,7 +418,7 @@
     {
       "id": "1161304211124932761",
       "name": "Rise(ライズ)",
-      "avatar": "https://cdn.discordapp.com/avatars/1161304211124932761/7679d635478ff03e2db67bbb47a2fcd8.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1161304211124932761/0c6f0ac835a108ab96470b477ff292b9.png?size=128",
       "roles": [
         "お絵描き民",
         "モンスト民",
@@ -1088,6 +1088,7 @@
       "avatar": "https://cdn.discordapp.com/avatars/1558511566469599272/5348baf377b58d3e653b76febbef01bf.png?size=128",
       "roles": [
         "グラブル民",
+        "DDFFの民",
         "ペルソナ民",
         "スマブラ民",
         "深夜帯メンション不可❌",
@@ -1228,7 +1229,7 @@
     {
       "id": "1165466195617665025",
       "name": "マリン",
-      "avatar": "https://cdn.discordapp.com/avatars/1165466195617665025/18b28c32b5eaf1045e862dc96623900f.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1165466195617665025/3a430aab136c849a4f9b16e3e11c594d.png?size=128",
       "roles": [
         "深夜帯メンション可⭕️",
         "夜活の民🌙"
@@ -1247,6 +1248,17 @@
       ],
       "comment": "自己紹介は準備中です。",
       "joinedAt": "2026-12-09T13:21:16.402000+00:00"
+    },
+    {
+      "id": "960755280667365457",
+      "name": "まめちゃ",
+      "avatar": "https://cdn.discordapp.com/avatars/960755280667365457/f7b5e5327ef0494550455be17c4c6f7f.png?size=128",
+      "roles": [
+        "深夜帯メンション可⭕️",
+        "夜活の民🌙"
+      ],
+      "comment": "自己紹介は準備中です。",
+      "joinedAt": "2026-12-13T19:40:25.821000+00:00"
     }
   ]
 }
